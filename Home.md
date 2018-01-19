@@ -14,9 +14,18 @@ Using a Lenovo M900 as an example:
 
     Domain              : XXXXXXXXX
     Manufacturer        : LENOVO
-    **Model               : 10FM0026US**
+    Model               : 10FM0026US
     Name                : XXXXXXXXX
     PrimaryOwnerName    : ACME
     TotalPhysicalMemory : 8478724096
+
+    PS C:\_PUBLIC_REPO> Get-WmiObject Win32_BIOS
+
+
+    SMBIOSBIOSVersion : FWKT86A  
+    Manufacturer      : LENOVO
+    Name              : FWKT86A  
+    SerialNumber      : XXXXXXX
+    Version           : LENOVO - 1860
 
 
