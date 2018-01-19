@@ -28,18 +28,8 @@ Using a Lenovo M900 as an example:
     SerialNumber      : XXXXXXX
     Version           : LENOVO - 1860
 
+Stepping through the code:
+
     if (($ComputerModel -eq '10FM0026US') -and ($FirmwareUpdateRan -eq 'FALSE') -and ($BIOSVersion -lt 'FWKT86A'))
-
-    { $Response = Show-InstallationPrompt -Message 'Executing BIOS update...please close all apps' -ButtonRightText 
-    'Cancel' -ButtonLeftText 'Continue' -Timeout 600
-              if ($Response -eq 'Cancel') { exit 12345 }
-
-              New-Item -Path HKLM:SOFTWARE -Name ACMEDesktop -Force
-              Set-ItemProperty -Path HKLM:SOFTWARE\ACMEDesktop -Name MeltdownFirmwareFix -Value "Yes" -Type String
-
-              set-location $dirfiles\M900
-              start-process flash.cmd -ArgumentList '/quiet' -Wait -PassThru
-              $FirmwareUpdateRan = 'TRUE'
-            }
 
 
