@@ -59,4 +59,4 @@ This is only shown if the BIOS update didn't force a reboot.  Currently, I only 
 
     Suspend-BitLocker -MountPoint C: -RebootCount 1 -Confirm:$false
 
-Suspends BitLocker for one reboot, otherwise laptop will go into recovery mode.  Note this command is supported for Windows 8 and later only.  For Windows 7 you will need to use manage-bde: _Manage-bde.exe –protectors –disable c:_
+Suspends BitLocker for one reboot, otherwise laptop will go into recovery mode.  Note this command is supported for Windows 8 and later only.  For Windows 7 you will need to use manage-bde: _Manage-bde.exe –protectors –disable c:_.  I didn't see any -rc option, so you will need to do something such as a scheduled task to turn it back on.
