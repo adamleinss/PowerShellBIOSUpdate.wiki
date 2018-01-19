@@ -56,3 +56,7 @@ Run the BIOS update
     Show-InstallationRestartPrompt -Countdownseconds 600 -CountdownNoHideSeconds 60
 
 This is only shown if the BIOS update didn't force a reboot.  Currently, I only found the T460S and Yoga S1 laptops do not force a reboot.  Since reboot isn't forced, we force one with a 10 minute countdown.
+
+    Suspend-BitLocker -MountPoint C: -RebootCount 1 -Confirm:$false
+
+Suspends BitLocker for one reboot, otherwise laptop will go into recovery mode.  Note this command is supported for Windows 8 and later only.  For Windows 7 you will need to use manage-bde: _Manage-bde.exe –protectors –disable c:_
