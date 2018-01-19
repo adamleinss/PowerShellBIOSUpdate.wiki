@@ -12,11 +12,11 @@ Using a Lenovo M900 as an example:
     PS C:\_PUBLIC_REPO> Get-WmiObject Win32_ComputerSystem
 
 
-    Domain              : lme.local
+    Domain              : XXXXXXXXX
     Manufacturer        : LENOVO
-    Model               : 10FM0026US
-    Name                : MKEWASP5290Y
-    PrimaryOwnerName    : Trisept Solutions
+    **Model               : 10FM0026US**
+    Name                : XXXXXXXXX
+    PrimaryOwnerName    : ACME
     TotalPhysicalMemory : 8478724096
 
 
