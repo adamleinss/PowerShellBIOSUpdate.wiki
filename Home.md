@@ -55,7 +55,7 @@ Show a prompt to end user.  The majority of the BIOS updates will force a reboot
     New-Item -Path HKLM:SOFTWARE -Name ACMEDesktop -Force
     Set-ItemProperty -Path HKLM:SOFTWARE\ACMEDesktop -Name MeltdownFirmwareFix -Value "Yes" -Type String
 
-This is useful for satisfying the detection rule for SCCM.  There's no good way of determining whether there is a failure of the BIOS update, other than running a compliancy report in your software/hardware inventory reporting tool to make sure the update happened.
+This is useful for satisfying the detection rule for SCCM.  There's no clean way of determining whether there is a failure of the BIOS update, other than running a compliancy report in your software/hardware inventory reporting tool to make sure the update happened.
 
     set-location $dirfiles\M900
 
