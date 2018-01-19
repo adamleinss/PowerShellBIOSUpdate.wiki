@@ -47,7 +47,7 @@ This is useful for satisfying the detection rule for SCCM.  There's no good way 
 
     set-location $dirfiles\M900
 
-Lenovo's flash utility doesn't accept absolute paths: we have to run it from the current directory, so we use set-location to force using the current directory.
+Lenovo's flash utility doesn't accept absolute paths: we have to run it from the current directory, so we use set-location to force the location folder.
 
     start-process flash.cmd -ArgumentList '/quiet' -Wait -PassThru
 
