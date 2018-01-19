@@ -1,0 +1,1 @@
+This is a quick and dirty script for PSADT (http://psappdeploytoolkit.com/) to deploy BIOS updates
