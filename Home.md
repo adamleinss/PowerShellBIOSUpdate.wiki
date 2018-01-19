@@ -44,7 +44,7 @@ Set _$BIOSVersion_ to FWKT86A as given for the M900 example above.
 
     if (($ComputerModel -eq '10FM0026US') -and ($FirmwareUpdateRan -eq 'FALSE') -and ($BIOSVersion -lt 'FWKT86A'))
 
-Once we run one at least one block of firmware update code, _$FirmwareUpdateRan_ will be set to TRUE. Setting this flag will prevent the restart prompt later on if we didn't run any update code.  _$BIOSVersion_ should be set to the version of the BIOS you are currently deploying.  Easiest way of getting this is just running **Get-WmiObject Win32_BIOS** on the test computer after you run the current BIOS update.
+Once we run one at least one block of firmware update code, _$FirmwareUpdateRan_ will be set to TRUE. Setting this flag will prevent the restart prompt later on if we didn't run any update code.  _$BIOSVersion_ should compared against the version of the BIOS you want to update to.  Easiest way of getting this is just running **Get-WmiObject Win32_BIOS** on the test computer after you run the current BIOS update.
 
     { $Response = Show-InstallationPrompt -Message 'Executing BIOS update...please close all apps' -ButtonRightText 
     'Cancel' -ButtonLeftText 'Continue' -Timeout 600
