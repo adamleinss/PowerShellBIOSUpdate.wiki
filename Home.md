@@ -34,4 +34,11 @@ Stepping through the code:
 
 Once we run one at least one block of firmware update code, _$FirmwareUpdateRan_ will be set to TRUE. Setting this flag will prevent the restart prompt later on if we didn't run any update code.  _$BIOSVersion_ should be set to the version of the BIOS you are currently deploying.  Easiest way of getting this is just running **Get-WmiObject Win32_BIOS** on the test computer after you run the current BIOS update.
 
+    { $Response = Show-InstallationPrompt -Message 'Executing BIOS update...please close all apps' -ButtonRightText 
+    'Cancel' -ButtonLeftText 'Continue' -Timeout 600
+    if ($Response -eq 'Cancel') { exit 12345 }
 
+Show a prompt to end user.  The majority of the BIOS updates will force a reboot right away without any warning, thus we display a message to the end user and allow them to cancel it.
+
+    New-Item -Path HKLM:SOFTWARE -Name ACMEDesktop -Force
+    Set-ItemProperty -Path HKLM:SOFTWARE\ACMEDesktop -Name MeltdownFirmwareFix -Value "Yes" -Type String
