@@ -4,28 +4,19 @@ PSADT is designed to be used in SCCM deployments, however, it is agnostic enough
 
 Main drivers in this script:
 
-Get-WmiObject Win32_ComputerSystem
-Get-WmiObject Win32_BIOS
+* Get-WmiObject Win32_ComputerSystem
+* Get-WmiObject Win32_BIOS
 
 Using a Lenovo M900 as an example:
 
-`PS C:\_PUBLIC_REPO> Get-WmiObject Win32_ComputerSystem`
+    PS C:\_PUBLIC_REPO> Get-WmiObject Win32_ComputerSystem
 
 
-`Domain              : lme.local`
-`Manufacturer        : LENOVO`
-`**Model             : 10FM0026US**`
-`Name                : XXXXXXXXXXXX`
-`PrimaryOwnerName    : ACME`
-`TotalPhysicalMemory : 8478724096`
+    Domain              : lme.local
+    Manufacturer        : LENOVO
+    Model               : 10FM0026US
+    Name                : MKEWASP5290Y
+    PrimaryOwnerName    : Trisept Solutions
+    TotalPhysicalMemory : 8478724096
 
-
-`PS C:\_PUBLIC_REPO> Get-WmiObject Win32_BIOS`
-
-
-`SMBIOSBIOSVersion : FWKT86A  `
-`Manufacturer      : LENOVO`
-`**Name              : FWKT86A  **`
-`SerialNumber      : XXXXXXXX`
-`Version           : LENOVO - 1860`
 
