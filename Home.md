@@ -32,7 +32,7 @@ Stepping through the code:
 
     $FirmwareUpdateRan = 'FALSE'
 
-Set initial status of $FirmwareUpdateRan to FALSE
+Set initial status of _$FirmwareUpdateRan_ to FALSE
 
     $ComputerModel = (Get-WmiObject Win32_ComputerSystem).Model
 
